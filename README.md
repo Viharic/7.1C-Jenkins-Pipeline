@@ -1,2 +1,2 @@
-# 7.1C-jenkins
+# 7.1C-Jenkins-Pipeline
 CI/CD pipeline
